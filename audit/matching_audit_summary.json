@@ -1,0 +1,86 @@
+{
+  "scope": "All merged_data rows and all archived acc_YYYY.csv rows; sampled raw daily files only.",
+  "merged_rows": 11085,
+  "exact_duplicate_excess_rows": 35,
+  "accident_key_duplicate_excess_rows": 49,
+  "non_boundary_rows": 8335,
+  "same_day_future_label_rows": 8266,
+  "date_rollover_rows": 69,
+  "direction_counts": {
+    "E": 11085
+  },
+  "year_counts": [
+    {
+      "year": 2017,
+      "rows": 3748,
+      "non_boundary": 2755,
+      "rollover": 29
+    },
+    {
+      "year": 2018,
+      "rows": 3931,
+      "non_boundary": 2920,
+      "rollover": 28
+    },
+    {
+      "year": 2019,
+      "rows": 3406,
+      "non_boundary": 2660,
+      "rollover": 12
+    }
+  ],
+  "archived_inputs": [
+    {
+      "year": 2017,
+      "rows": 8184,
+      "saved_time_equals_ceil": 8184,
+      "non_boundary_rows": 6002,
+      "rollover_rows": 60,
+      "zone_E_rows": 3801,
+      "zone_S_rows": 3814,
+      "zone_S_start_less_than_end": 0
+    },
+    {
+      "year": 2018,
+      "rows": 8703,
+      "saved_time_equals_ceil": 8703,
+      "non_boundary_rows": 6450,
+      "rollover_rows": 52,
+      "zone_E_rows": 3793,
+      "zone_S_rows": 3808,
+      "zone_S_start_less_than_end": 0
+    },
+    {
+      "year": 2019,
+      "rows": 8008,
+      "saved_time_equals_ceil": 8008,
+      "non_boundary_rows": 6066,
+      "rollover_rows": 36,
+      "zone_E_rows": 3747,
+      "zone_S_rows": 3750,
+      "zone_S_start_less_than_end": 0
+    }
+  ],
+  "gyeongbu_direction_counts": [
+    {
+      "방향": "부산",
+      "기점종점방향구분코드": "E",
+      "rows": 1442
+    },
+    {
+      "방향": "서울",
+      "기점종점방향구분코드": "E",
+      "rows": 1132
+    }
+  ],
+  "daily_file_first_date_counts": {
+    "2017": 365,
+    "2018": 364,
+    "2019": 361
+  },
+  "sample_raw_duplicate_key_rows": 0,
+  "sample_rows": 141,
+  "sample_saved_rule_matches": 141,
+  "sample_floor_matches_saved_speeds": 39,
+  "sample_state_changes_ceil_to_floor": 14
+}

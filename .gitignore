@@ -1,0 +1,12 @@
+# Local inputs and generated data
+data/
+accident_data/
+vds_data/
+*.csv
+!audit/*.csv
+*.xlsx
+*.zip
+audit/local/
+.jupyter_runtime/
+.ipynb_checkpoints/
+__pycache__/
